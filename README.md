@@ -52,6 +52,7 @@ brew install --cask codex
 - [**Use Codex with the Agents SDK**](https://developers.openai.com/codex/guides/agents-sdk) — Turn Codex CLI into an MCP server callable from the Agents SDK with `codex()` and `codex-reply()` tools.
 - [**Introducing Codex — OpenAI Blog**](https://openai.com/index/introducing-codex/) — Original launch announcement. Cloud-based software engineering agent with sandboxed execution and GitHub integration.
 - [**Introducing the Codex App**](https://openai.com/index/introducing-the-codex-app/) — Desktop app evolution, covering the full software development lifecycle from design through shipping.
+- [**ReMynd**](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 📄 [Full Codex data →](data/codex.md)
 
